@@ -4,14 +4,17 @@ Spring security is for protecting your data and business logic inside your web a
 
 Security for web development will be implemented in different ways, like using Firewalls, HTTPS, SSL, Authentication, Authorization etc.
 
-Using spring security we can avoid most common attacks like CSRF, CORS, Broken Authentication inside your application.
+Using spring security we can avoid most common attacks like CSRF, CORS, Broken Authentication inside our application.
 
 # Why we use spring security framework.
 
 - Application security is not fun and it is challenging to implement with our own custom code / framework.
 - Spring security built by a team at spring who are good at security by considering all the security scenarios, so there is no need to re-invent the wheel.
--Spring security handles common security vulnerabilities like CSRF, CORS etc
-
+- Spring security handles common security vulnerabilities like CSRF, CORS etc. For any security vulnerabilities identified, the framework will be patched immediately as it is being used by many organizations.
+- Using Spring Security we can secure our pages/ API paths, enforce roles, method level
+security etc. with minimum configurations easily.
+- Spring Security supports various standards of security to implement authentication, like using
+user name/password authentication, JWT tokens, Auth2, OpenID etc.
 
 
 
